@@ -38,17 +38,26 @@ Client sites are private code, so they aren't published here. These are the proj
 | [BillyRx](https://billyrx.com) (USA) | Speed optimisation | Optimised 41 key URLs to a 95+ PageSpeed score |
 | Howell Traps (USA) | WooCommerce store rebuild (launching soon) | Moved an old Shift4Shop store to WordPress, WooCommerce and Elementor Pro, including a full catalogue of trap machines with variable pricing |
 
-**Other recent projects**
+**More client projects**
 
-- **Property marketplace (Israel):** rebuilt every page and the header and footer in Elementor, and fixed property-image sync between the user area and the admin
-- **3D virtual-tour studio (Sweden):** WordPress rebuild, fixed unstyled pages, and cut the showreel video from 144 MB to 21 MB
-- **Concierge company (France):** lightweight custom WordPress build with no page builder, a host migration, SSL and redirects, PageSpeed 97
-- **Esoteric jewellery store (USA):** WooCommerce shop with per-product designs and a customer guide added to every product
-- **Digital-product store (UK):** WooCommerce digital downloads, 16 branded order emails, and email deliverability fixes (SPF/DKIM)
-- **Hacked-site rescues (Germany, USA):** malware and backdoor removal, rogue admin cleanup, hardening, and a written security report
-- **Charity website (UK):** caching, image optimisation and asset minification
-- **Business sites:** a wedding planner (India), a machinery sales and plant hire firm, a consulting and training firm, a tutor, and an insurance agency
-- **Hosting migrations:** moved a photography site from GoDaddy to Hostinger
+| Client | Project | What I did |
+|---|---|---|
+| [Build-In House](https://buildin-house.com) (Israel) | Hebrew (RTL) property & services marketplace | Rebuilt every page, header and footer in Elementor; Google Maps locations, service filters, request forms and property-image sync fixes |
+| [xcLens](https://www.xclens.se) & [3Dvisning](https://www.3dvisning.se) (Sweden) | 3D virtual-tour & photography studio | Full WordPress rebuild, fixed unstyled pages, cut the showreel video from 144 MB to 21 MB |
+| [UNI Conciergerie](https://www.uni-conciergerie.fr) (France) | Concierge services company, Strasbourg | Lightweight custom WordPress build with no page builder, host migration, SSL and 301 redirects, PageSpeed 97 |
+| [Occulty Pentacles](https://occultypentacles.com) (USA) | WooCommerce jewellery store | Store build with 25 pentacle products, per-product designs, a customer guide on every product and FAQ |
+| [GrapplePlay](https://grappleplay.com) (UK) | Digital-product store | WooCommerce single-product landing page, digital downloads, 16 branded order emails and Brevo email setup (SPF/DKIM) |
+| [semperfinc.com](https://semperfinc.com) (USA) | Real-estate website | Elementor site support and fixed an editor crash on every page |
+| [Plush Weddings](https://plushweddings.in) (India) | Wedding & event planner website | WordPress site, branded WhatsApp and social link previews |
+| [Suite Zest](https://suitezest.com) (USA) | Ongoing WordPress care | Site design updates, form fixes, and a full security cleanup and hardening |
+| [KFZ Böhringer](https://kfz-boehringer.de) (Germany) | Car garage website | Security cleanup, hardening and responsive layout fixes, with a written report |
+| [Aryana Aid](https://www.aryanaaid.org.uk) (UK) | Charity website | Speed optimisation: caching, image optimisation, preloading and minification |
+| [Neikoles Insurance](https://neikolesinsurance.com) (USA) | Insurance agency website | Email delivery audit and SMTP fix plan |
+| [Daniele Novara](https://www.danielenovara.com) (Italy) | WordPress website | Form and site updates |
+| DMC Sales | Machinery sales & plant hire | WordPress rebuild of the company website |
+| Goldhen Solutions LLC (USA) | Consulting & training firm | One-page WordPress website |
+| Tutor marketplace | Online tutoring platform | Tutor sign-ups and approvals, wallet, commission and withdrawals |
+| Nathan King Photography (USA) | Hosting migration | Moved the WordPress site from GoDaddy to Hostinger |
 
 ### 🧰 Tools I work with
 
