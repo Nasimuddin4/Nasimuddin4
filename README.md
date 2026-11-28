@@ -29,35 +29,64 @@
 
 Client sites are private code, so they aren't published here. These are the projects behind the work.
 
-**Completed projects**
+**Client websites**
 
-| Client | Project | What I did |
-|---|---|---|
-| [TriCounty Career Academy](https://tricountycareer.com) (USA) | Training academy website + student portal | WordPress, WooCommerce & Elementor build with a custom plugin for student registration, course enrollments, Stripe/PayPal checkout, 8 certificate types with bulk import and QR verification, Supabase data sync, and SEO-safe 301 redirects from the old domain. ⭐ 5-star review |
-| R.H. Peterson brand sites (USA): [Fire Magic](https://firemagicgrills.com), [RH Peterson](https://www.rhpeterson.com), [American Outdoor Grill](https://americanoutdoorgrill.com), [Real Fyre](https://realfyre.com), [American Fyre Designs](https://americanfyredesigns.com) | Mobile responsive fixes across 5 sites | Fixed mobile and tablet layouts on WPBakery and Smart Slider 3 pages without breaking desktop |
-| [BillyRx](https://billyrx.com) (USA) | Speed optimisation | Optimised 41 key URLs to a 95+ PageSpeed score |
-| Howell Traps (USA) | WooCommerce store rebuild (launching soon) | Moved an old Shift4Shop store to WordPress, WooCommerce and Elementor Pro, including a full catalogue of trap machines with variable pricing |
+| Website | Industry | Country | What I did |
+|---|---|---|---|
+| [TriCounty Career Academy](https://tricountycareer.com) | Career training academy | USA | WordPress, WooCommerce & Elementor build + custom plugin: student registration, enrollments, Stripe/PayPal, 8 certificate types with QR verification, Supabase sync. ⭐ 5-star review |
+| [Build-In House](https://buildin-house.com) | Property & services marketplace (Hebrew, RTL) | Israel | Full Elementor rebuild, maps, service filters, request forms |
+| [TutorPalz](https://tutorpalz.com) | Online tutoring marketplace | – | Tutor sign-ups and approvals, Lessonspace online-classroom integration, wallet and commissions |
+| [MÁ PEPS](https://mapeps.co.nz) | Product brand | New Zealand | WordPress site with a batch-based product verification system |
+| [Caribe Yacht Group](https://caribeyachtgroup.com) | Yacht sales | – | WordPress site with live boats.com inventory API |
+| Howell Traps | Trap & skeet machines | USA | WooCommerce rebuild from Shift4Shop with a full product catalogue (launching soon) |
+| [xcLens](https://www.xclens.se) & [3Dvisning](https://www.3dvisning.se) | 3D virtual tours & photography | Sweden | WordPress rebuild, video optimisation (144 MB → 21 MB) |
+| [UNI Conciergerie](https://www.uni-conciergerie.fr) | Concierge services | France | Custom WordPress build without a page builder, migration, PageSpeed 97 |
+| [Kaupp Systembau](https://kauppsystembau.de) | Patio roofs & pergolas | Germany | Complete website redesign |
+| [Occulty Pentacles](https://occultypentacles.com) | Esoteric jewellery | – | WooCommerce store with 25 products and customer guides |
+| [GrapplePlay](https://grappleplay.com) | Kids’ martial-arts digital products | UK | WooCommerce digital downloads, 16 branded order emails, email deliverability setup |
+| [Encore The Barber](https://encorethebarber.com) | Barber tools store | – | WordPress / WooCommerce store |
+| [STNX](https://stnx.store) | Vape brand | – | WooCommerce store |
+| [Gennet Gear](https://gennetgear.com) | Brand & shop | – | WooCommerce shop page |
+| [First Class Car Sales](https://firstclasscarsales.com.au) | Car dealership | Australia | WordPress website with stock listings |
+| [BillyRx](https://billyrx.com) | Health & wellness | USA | Speed optimisation of 41 URLs to 95+ PageSpeed |
+| R.H. Peterson group: [Fire Magic](https://firemagicgrills.com), [RH Peterson](https://www.rhpeterson.com), [American Outdoor Grill](https://americanoutdoorgrill.com), [Real Fyre](https://realfyre.com), [American Fyre Designs](https://americanfyredesigns.com) | Grills & fireplaces | USA | Mobile and tablet responsive fixes across 5 sites |
+| [Rassas, North & Associates](https://rassaslaw.com) | Law firm | USA | WordPress website |
+| [Veteran Advocate](https://veteransclaimslawyers.com) | Veterans’ claims law | USA | WordPress website |
+| [Mars Bail Bonding](https://marsbailbonding.com) | Bail bonds | USA | WordPress website |
+| [Pearl Dental Group](https://www.pearldentalgroup.com) | Dental clinic | – | WordPress website & SEO |
+| [SaniBeauty](https://sanibrows.com) | Permanent makeup & skin care | USA | WordPress website |
+| [Quality Bathtub Refinishing](https://qualitybathtubrefinishingnc.com) | Home services | USA | WordPress website & content updates |
+| [The Best Time Ever](https://thebesttimeeverlive.com) | Live band | – | WordPress website |
+| [Sayer McShane](https://sayermcshane.com) | Musician | – | WordPress website |
+| [Jack and Gin Music](https://jackandginmusic.com) | Musicians | – | WordPress website |
+| [Leafs Cigar Lounge](https://leafscigarlounge.com) | Cigar lounge | – | WordPress website |
+| [Angeas](https://angeas.com) | Capital management | – | WordPress website |
+| [PDM Industries](https://pdmind.com) | Industrial manufacturing | – | WordPress website rebuild |
+| [PRAS](https://pras.com) | Plastics recycling conference | – | WordPress website |
+| [TheVirtualX](https://thevirtualx.io) | Web platform | – | WordPress website & dashboard |
+| [Goldhen Solutions](https://goldhensolutions.com) | Consulting & training | USA | One-page WordPress website |
+| [Cathy Eleam](https://cathyeleam.org) | Life coach | – | WordPress website |
+| [Suite Zest](https://suitezest.com) & [LogTrans Corporation](https://www.logtranscorporation.com) | Business services & logistics | – | Ongoing WordPress care, hosting fixes, security cleanup & hardening |
+| [Neikoles Insurance](https://neikolesinsurance.com) | Insurance agency | – | Email delivery audit |
+| [semperfinc.com](https://semperfinc.com) | Real estate | – | Elementor site support, editor crash fix |
+| [Coral Stone and Marble](https://coralstoneandmarble.com) | Natural stone export | Dominican Republic | WordPress website |
+| [Latitud](https://latitud-rent.com) | Travel gear rental | – | WordPress website |
+| [DMC Sales and Plant Hire](https://dmcsales.ie) | Machinery sales & plant hire | Ireland | WordPress website rebuild |
+| [Counselling in Motion](https://counsellinginmotion.co.uk) | Walk-and-talk therapy | UK | WordPress website |
+| [Aryana Aid](https://www.aryanaaid.org.uk) | Charity | UK | Speed optimisation |
+| [KFZ Böhringer](https://kfz-boehringer.de) | Car garage | Germany | Website build, security cleanup & hardening |
+| [Weerbaarheidscampus](https://weerbaarheidscampus.nl) | Resilience training | Netherlands | WordPress website |
+| VME Partners | Property management | Belgium | WordPress website |
+| [Spice K](https://spicek.ch) | DJ & nightlife | Switzerland | WordPress website |
+| [XO Boats](https://xoboats.com) | Boat manufacturer | Sweden | WordPress website |
+| [Riad Palais des Princesses](https://palaisdesprincesses.com) | Boutique hotel & spa | Morocco | WordPress website |
+| [Digital Agility](https://digitalagility.com.au) | IT consulting | Australia | WPBakery website work |
+| [Plush Weddings](https://plushweddings.in) | Wedding planners | India | WordPress website |
+| [Daniele Novara](https://www.danielenovara.com) | Personal brand | Italy | WordPress updates |
+| [Samade Tunji](https://samadetunji.com) | Personal brand | – | WordPress page build |
+| Nathan King Photography | Photography | USA | GoDaddy → Hostinger migration |
 
-**More client projects**
-
-| Client | Project | What I did |
-|---|---|---|
-| [Build-In House](https://buildin-house.com) (Israel) | Hebrew (RTL) property & services marketplace | Rebuilt every page, header and footer in Elementor; Google Maps locations, service filters, request forms and property-image sync fixes |
-| [xcLens](https://www.xclens.se) & [3Dvisning](https://www.3dvisning.se) (Sweden) | 3D virtual-tour & photography studio | Full WordPress rebuild, fixed unstyled pages, cut the showreel video from 144 MB to 21 MB |
-| [UNI Conciergerie](https://www.uni-conciergerie.fr) (France) | Concierge services company, Strasbourg | Lightweight custom WordPress build with no page builder, host migration, SSL and 301 redirects, PageSpeed 97 |
-| [Occulty Pentacles](https://occultypentacles.com) (USA) | WooCommerce jewellery store | Store build with 25 pentacle products, per-product designs, a customer guide on every product and FAQ |
-| [GrapplePlay](https://grappleplay.com) (UK) | Digital-product store | WooCommerce single-product landing page, digital downloads, 16 branded order emails and Brevo email setup (SPF/DKIM) |
-| [semperfinc.com](https://semperfinc.com) (USA) | Real-estate website | Elementor site support and fixed an editor crash on every page |
-| [Plush Weddings](https://plushweddings.in) (India) | Wedding & event planner website | WordPress site, branded WhatsApp and social link previews |
-| [Suite Zest](https://suitezest.com) (USA) | Ongoing WordPress care | Site design updates, form fixes, and a full security cleanup and hardening |
-| [KFZ Böhringer](https://kfz-boehringer.de) (Germany) | Car garage website | Security cleanup, hardening and responsive layout fixes, with a written report |
-| [Aryana Aid](https://www.aryanaaid.org.uk) (UK) | Charity website | Speed optimisation: caching, image optimisation, preloading and minification |
-| [Neikoles Insurance](https://neikolesinsurance.com) (USA) | Insurance agency website | Email delivery audit and SMTP fix plan |
-| [Daniele Novara](https://www.danielenovara.com) (Italy) | WordPress website | Form and site updates |
-| DMC Sales | Machinery sales & plant hire | WordPress rebuild of the company website |
-| Goldhen Solutions LLC (USA) | Consulting & training firm | One-page WordPress website |
-| Tutor marketplace | Online tutoring platform | Tutor sign-ups and approvals, wallet, commission and withdrawals |
-| Nathan King Photography (USA) | Hosting migration | Moved the WordPress site from GoDaddy to Hostinger |
+Plus more WordPress and Squarespace builds for clients in healthcare, consulting and small business.
 
 ### 🧰 Tools I work with
 
