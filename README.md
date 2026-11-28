@@ -25,6 +25,31 @@
 | **The Wild Treks** | Website concept for a Himalayan trekking company: filterable trek cards, live departures table, trek detail page with a booking calculator, fully responsive | [Live](https://wildtreks-mockup.vercel.app) · [Code](https://github.com/Nasimuddin4/wildtreks-trekking-website) |
 | **World TV** | Web app that streams 10,000+ free live TV channels from around the world with search and country filters | [Live](https://world-tv-ebon.vercel.app) · [Code](https://github.com/Nasimuddin4/world-tv) |
 
+### 💼 Client work
+
+Client sites are private code, so they aren't published here. These are the projects behind the work.
+
+**Completed projects**
+
+| Client | Project | What I did |
+|---|---|---|
+| [TriCounty Career Academy](https://tricountycareer.com) (USA) | Training academy website + student portal | WordPress, WooCommerce & Elementor build with a custom plugin for student registration, course enrollments, Stripe/PayPal checkout, 8 certificate types with bulk import and QR verification, Supabase data sync, and SEO-safe 301 redirects from the old domain. ⭐ 5-star review |
+| R.H. Peterson brand sites (USA): [Fire Magic](https://firemagicgrills.com), [RH Peterson](https://www.rhpeterson.com), [American Outdoor Grill](https://americanoutdoorgrill.com), [Real Fyre](https://realfyre.com), [American Fyre Designs](https://americanfyredesigns.com) | Mobile responsive fixes across 5 sites | Fixed mobile and tablet layouts on WPBakery and Smart Slider 3 pages without breaking desktop |
+| [BillyRx](https://billyrx.com) (USA) | Speed optimisation | Optimised 41 key URLs to a 95+ PageSpeed score |
+| Howell Traps (USA) | WooCommerce store rebuild (launching soon) | Moved an old Shift4Shop store to WordPress, WooCommerce and Elementor Pro, including a full catalogue of trap machines with variable pricing |
+
+**Other recent projects**
+
+- **Property marketplace (Israel):** rebuilt every page and the header and footer in Elementor, and fixed property-image sync between the user area and the admin
+- **3D virtual-tour studio (Sweden):** WordPress rebuild, fixed unstyled pages, and cut the showreel video from 144 MB to 21 MB
+- **Concierge company (France):** lightweight custom WordPress build with no page builder, a host migration, SSL and redirects, PageSpeed 97
+- **Esoteric jewellery store (USA):** WooCommerce shop with per-product designs and a customer guide added to every product
+- **Digital-product store (UK):** WooCommerce digital downloads, 16 branded order emails, and email deliverability fixes (SPF/DKIM)
+- **Hacked-site rescues (Germany, USA):** malware and backdoor removal, rogue admin cleanup, hardening, and a written security report
+- **Charity website (UK):** caching, image optimisation and asset minification
+- **Business sites:** a wedding planner (India), a machinery sales and plant hire firm, a consulting and training firm, a tutor, and an insurance agency
+- **Hosting migrations:** moved a photography site from GoDaddy to Hostinger
+
 ### 🧰 Tools I work with
 
 <p>
