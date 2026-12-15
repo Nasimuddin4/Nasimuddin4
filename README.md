@@ -40,7 +40,7 @@ Client sites are private code, so they aren't published here. These are the proj
 </table>
 
 <details>
-<summary><b>Full list of 50+ client projects</b>: industry, country and what I did</summary>
+<summary><b>Full list of 100+ client projects</b>: industry, country and what I did</summary>
 
 | Website | Industry | Country | What I did |
 |---|---|---|---|
